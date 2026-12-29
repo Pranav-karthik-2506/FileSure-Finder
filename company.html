@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf9ff">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('filesure-theme')||'light'}catch{document.documentElement.dataset.theme='light'}</script>
+  <title>Company details | FileSure Finder</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="detail-page">
+  <header class="site-header"><nav class="container nav-wrap" aria-label="Main navigation">
+    <a class="brand" href="index.html#top" aria-label="FileSure Finder home"><span class="brand-mark" aria-hidden="true">F</span><span>FILESURE <span class="brand-light">FINDER</span></span></a>
+    <div class="nav-links" id="site-navigation" aria-label="Site links"><a href="index.html#top">Home</a><a href="index.html#directory">Directory</a><a href="index.html#about">About</a><a href="index.html#search">Help</a></div>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">☾</button>
+  </nav></header>
+  <main class="container detail-shell">
+    <a class="back-link" href="index.html#directory">← Back to company directory</a>
+    <p id="company-loading" class="detail-loading" role="status">Loading company details…</p>
+    <p id="company-error" class="detail-error" role="status" hidden></p>
+    <div id="company-profile" class="profile-layout" hidden>
+      <aside class="profile-sidebar" aria-label="Company profile sections"><p>ON THIS PAGE</p><nav id="profile-nav"></nav></aside>
+      <div class="profile-content">
+        <article class="profile-card profile-header-card"><div class="profile-avatar" aria-hidden="true" id="company-avatar"></div><div class="profile-header-copy"><div class="profile-name-line"><h1 id="company-name"></h1><span id="company-status" class="profile-status"></span></div><div class="profile-cin-line"><span id="company-number"></span><button id="copy-cin" type="button">Copy CIN</button><span id="copy-feedback" role="status" aria-live="polite"></span></div></div></article>
+        <section id="overview" class="profile-section profile-card"><h2>Overview</h2><div class="profile-grid"><section class="profile-field"><span>Registered name</span><strong id="company-overview-name"></strong></section><section class="profile-field"><span>Previous name</span><strong id="company-old-name"></strong></section><section class="profile-field"><span>Registration status</span><strong id="overview-status"></strong></section></div></section>
+        <section id="registration" class="profile-section profile-card"><h2>Registration</h2><div class="profile-grid"><section class="profile-field"><span>Corporate identification number</span><strong id="registration-cin"></strong></section><section class="profile-field"><span>Registered state</span><strong id="company-state"></strong></section><section class="profile-field"><span>Incorporated</span><strong id="company-date"></strong></section><section class="profile-field"><span>Company type</span><strong id="company-type"></strong></section></div></section>
+        <section id="people" class="profile-section profile-card"><h2>People</h2><p class="profile-unavailable">Director and management records are not included in this dataset.</p></section>
+        <section id="public-documents" class="profile-section profile-card"><h2>Public documents</h2><p class="profile-unavailable">Document records are not included in this dataset.</p></section>
+        <section id="financials" class="profile-section profile-card"><h2>Financials</h2><div class="profile-grid"><section class="profile-field capital-field"><span>Paid-up capital</span><strong id="company-capital"></strong></section></div><p class="profile-unavailable">Revenue, profit and loss, assets, and statements are not included in this dataset.</p></section>
+        <section id="funding" class="profile-section profile-card"><h2>Funding</h2><p class="profile-unavailable">Funding records are not included in this dataset.</p></section>
+        <section id="charges" class="profile-section profile-card"><h2>Charges</h2><p class="profile-unavailable">Charge records are not included in this dataset.</p></section>
+        <section id="annual-return" class="profile-section profile-card"><h2>Annual return</h2><p class="profile-unavailable">Annual return records are not included in this dataset.</p></section>
+        <section id="annual-filings" class="profile-section profile-card"><h2>Annual filings</h2><p class="profile-unavailable">Annual filing records are not included in this dataset.</p></section>
+        <section id="gst-registrations" class="profile-section profile-card"><h2>GST registrations</h2><p class="profile-unavailable">GST registration records are not included in this dataset.</p></section>
+        <section id="epfo" class="profile-section profile-card"><h2>EPFO</h2><p class="profile-unavailable">EPFO records are not included in this dataset.</p></section>
+        <section id="related-companies" class="profile-section profile-card"><h2>Related companies</h2><p class="profile-unavailable">Related company relationships are not included in this dataset.</p></section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-main">
+    <section class="footer-brand-block"><a class="brand footer-brand" href="index.html#top"><span class="brand-mark" aria-hidden="true">F</span><span>FILESURE <span class="brand-light">FINDER</span></span></a><p id="about">Company discovery made clear. Search and compare sample company records in one place.</p></section>
+    <nav class="footer-column" aria-label="Search links"><h3>Search</h3><a href="index.html#search">Company Search</a></nav>
+    
+    <nav class="footer-column" aria-label="Company links"><h3>Company</h3><a href="index.html#about">About</a></nav>
+    
+  </div><div class="container footer-disclaimer"><strong>ⓘ Disclaimer</strong><p>This directory is a demonstration using sample records. Confirm company information with an authoritative source before relying on it.</p></div><div class="container footer-copyright"><span>© <span class="current-year"></span> FileSure Finder. Demo project.</span></div></footer>
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/company.js"></script>
+</body>
+</html>
